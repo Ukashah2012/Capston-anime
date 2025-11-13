@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image:linear-gradient(purple,blue);
+            background-size:100% 100%;
+        background-repeat:no-repeat;   
+        }
+    </style>
+</head>
+<body>
+    <center>
+    <section>
+        <img class="myslides" src="Gojo.jpeg" style="height:500px">
+        <img class="myslides" src="download (2).jpeg" style="height:500px">
+        <img class="myslides" src="download (3).jpeg" style="height:500px">
+        <img class="myslides" src="download (1).jpeg" style="height:500px">
+        <img class="myslides" src="download (4).jpeg" style="height:500px">
+        <img class="myslides" src="download (5).jpeg" style="height:500px">
+        <img class="myslides" src="download (6).jpeg" style="height:500px">
+        <img class="myslides" src="download (7).jpeg" style="height:500px">
+        <img class="myslides" src="images.jpeg" style="height:500px">
+        <img class="myslides" src="download (8).jpeg" style="height:500px">
+        <img class="myslides" src="Madara Uchiha.jpeg" style="height:500px">
+        <img class="myslides" src="naruto.jpeg" style="height:500px">
+    </section>
+    <script>
+        var index=0
+        carousel();
+        function carousel()
+        {
+            var i;
+            var x=document.getElementsByClassName("myslides")
+            for(i=0;i<x.length;i++)
+        {
+            x[i].style.display="none";
+        }
+        index++;
+        if(index>x.length)
+        {
+            index=1;
+        }
+        x[index-1].style.display="block";
+        setTimeout(carousel,3000);
+        }
+    </script>
+    </center>
+</body>
+</html>
